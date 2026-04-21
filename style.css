@@ -1,4 +1,8 @@
 body {
+  feature measurement: 12"-height, 14"- length, 16mm-thickness ;
+  }
+
+body {
   font-optical-sizing: inherit;
   font-size: 20px;
 }
