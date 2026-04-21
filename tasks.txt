@@ -1,4 +1,5 @@
-1. Finish Git practice
-2. Review branches
-3. Push project to GitHub
-4. Review content
+Trying my hands on new commands
+Finish Git practice
+Review branches
+Push project to GitHub
+Review content
